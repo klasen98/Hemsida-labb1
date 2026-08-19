@@ -4,11 +4,14 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css">
-    <title></title>
+    <title>Jompas dojor</title>
   </head>
   <body>
 
     <header>
+
+             <div class="logo">Jompas Dojor</div>
+
       <nav>
         <ul>  
           <li><a href="index.html">Start</a></li>
@@ -32,25 +35,46 @@
 
       </p>
 
-      <form class=contact-form">
+      <form class="contact-form">
         <div class="form-group">
         <label for="namn">Namn</label>
         <input type="text" id="namn" name="namn" required>
         </div>
 
-        <div class="form'">
+        <div class="form-group">
           <label for="epost">E-post</label>
           <input type="email" id="epost" name="epost" required>
         </div>
 
+        <div class="form-group">
+          <label for="amne">Ämne</label>
+          <select id="amne" name="amne" required>
+            <option value="">Välj ett ämne</option>
+            <option value="bestallning">Fråga om beställning</option>
+            <option value="produkt">Fråga om produkt</option>
+            <option value="retur">Retur eller reklamation</option>
+            <option value="ovrigt">Övrigt</option>
+
+          </select>
+        </div>
+
+        <div class="form-group">
+          <label for="meddelande">Meddelande</label>
+          <textarea id="meddelande" name="meddelande" rows="6" required></textarea>
+        </div>
+
+        <button type="submit">Skicka meddelande</button>
         
 
 
-
       </form>
-
     </main>
 
+     <footer>
+      <p>Jompas dunderbutik &middot; Snabbaskorgatan 67, Stockholm &middot; info@jompasdojor.se</p>
+      <p>&copy; 2026 Jompas dunderbutik</p>
+      <p><a href="privacy.html">Integritetspolicy</a></p>
+      </footer>
 
     
   </body>

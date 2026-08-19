@@ -9,6 +9,14 @@ body {
   line-height: 1.6;
 }
 
+.about-image {
+  width: 100%;
+  max-width: 450px;
+  border-radius: 100px;
+  margin: 1.5rem auto;
+  display: block;
+}
+
 /*  Header och meny  */
 header {
   display: flex;
@@ -139,6 +147,66 @@ main h1 {
   flex-grow: 0;
 }
 
+/* Kontaktformulär  */
+form {
+  background-color: #f9fafb;
+  border: 1px solid #e5e7eb;
+  border-radius: 8px;
+  padding: 1.5rem;
+  max-width: 500px;
+  margin: 1.5rem auto;
+  text-align: left;
+}
+
+.form-group {
+  margin-bottom: 1rem;
+}
+
+label {
+  display: block;
+  margin-bottom: 0.4rem;
+  font-weight: 500;
+}
+
+input,
+select,
+textarea {
+  width: 100%;
+  padding: 0.6rem;
+  border: 1px solid #d1d5db;
+  border-radius: 6px;
+  font-family: inherit;
+  font-size: 1rem;
+}
+
+textarea {
+  resize: vertical;
+}
+
+button {
+  background-color: #fbbf24;
+  color: #1f2937;
+  border: none;
+  padding: 0.75rem 1.5rem;
+  border-radius: 6px;
+  font-weight: bold;
+  cursor: pointer;
+}
+
+button:hover {
+  background-color: #f59e0b;
+}
+
+/* Fokus-styling  */
+a:focus,
+button:focus,
+input:focus,
+select:focus,
+textarea:focus {
+  outline: 3px solid #0dff00;
+  outline-offset: 2px;
+}
+
 /*  Footer  */
 footer {
   background-color: #1f2937;
@@ -160,4 +228,23 @@ footer a {
   border-radius: 8px;
   margin: 1.5rem auto;  
   display: block;
+}
+
+/* privacy */
+.privacy-content {
+  text-align: left;
+  max-width: 700px;
+  margin: 0 auto;
+}
+
+.privacy-content h2 {
+  margin-top: 1.5rem;
+  color: #1f2937;
+}
+
+.privacy-note {
+  font-style: italic;
+  color: #6b7280;
+  font-size: 0.9rem;
+  margin-top: 2rem;
 }
