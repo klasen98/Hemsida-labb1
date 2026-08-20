@@ -27,6 +27,10 @@ header {
   padding: 1rem 2rem;
   background-color: #1f2937;
   color: white;
+  position: sticky;
+  top: 0;
+  z-index: 100;
+  
 }
 
 .logo {
@@ -111,7 +115,32 @@ main h1 {
   text-align: center;
   display: flex;
   flex-direction: column;
+  position: relative;
 }
+
+.badge {
+  position: absolute;
+  top: 0rem;
+  left: 0rem;
+  padding: 0.25rem 0.6rem;
+  border-radius: 4px;
+  font-size: 0.75rem;
+  font-weight: bold;
+  color: black;
+  background-color: lightgreen; /
+}
+
+.badge-rea {
+  background-color: yellow;
+  color: black;
+}
+  
+
+
+.badge-popu {
+  background-color: orange;
+}
+
 
 .produkt-skor img {
   width: 100%;
@@ -148,6 +177,32 @@ main h1 {
   margin-top: 0.5rem;
   flex-grow: 0;
 }
+
+.product-container {
+  display: flex;
+  flex-wrap: wrap;
+}
+
+.product-container .produkt-skor {
+  width: 33%;
+  box-sizing: border-box;
+}
+
+/* Surfplatta*/
+@media (max-width: 900px) {
+  .product-container .produkt-skor {
+    width: 47%;
+  }
+}
+
+/* Mobil */
+@media (max-width: 600px) {
+  .product-container .produkt-skor {
+    width: 100%;
+  }
+}
+
+
 
 /* Kontaktformulär  */
 form {
