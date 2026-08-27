@@ -1,0 +1,59 @@
+[
+    {
+       "id": 1,
+       "name": "Nike Vaporfly Next% 4",
+       "description": "Flyg fram. Lätt, snabb och responsiv löparsko som ger dig extra fart i varje steg.",
+       "price": 2900, 
+       "image": "https://cdn.intersport.se/productimages/690x600/163146601000_10.jpg",
+       "imageAlt": "Svart/röd Nike löparskor tävling",
+       "badge": "Populär"
+
+    },
+
+
+
+    {
+        "id": 2,
+        "name": "Nike Alphafly Next% 3",
+        "description": "Byggd för fart. En explosiv löparsko för dig som vill springa snabbare och längre.",
+        "price": 3400,
+        "image": "https://cdn.intersport.se/productimages/690x600/157109608000_10.jpg",
+        "imageAlt": "Gul Nike löparskor tävling",
+        "badge": "Nyhet"
+    },
+
+
+    {
+        "id": 3,
+        "name": "Nike Vomero Premium",
+        "description": "Lätt på foten, snabb på vägen. Komfortabel löparsko med härlig energi i steget.",
+        "price": 2400,
+        "image": "https://cdn.intersport.se/productimages/690x600/161653901000_10.jpg",
+        "imageAlt": "Vit Nike löparskor träning",
+        "badge": "Rea"
+
+    },
+
+
+    {
+        "id": 4,
+        "name": "Nike ACG Ultrafly Trail 2",
+        "description": "Redo för terrängen. Greppsäker och tålig trailsko som ger stabilitet och kontroll när stigen blir teknisk.",
+        "price": 2800,
+        "image": "https://cdn.intersport.se/productimages/690x600/161653701000_10.jpg",
+        "imageAlt": "Orange/röd Nike löparskor terräng",
+        "badge": "Rea"
+    },
+
+    {
+        "id": 5,
+        "name": "Nike Ultrafly Trail 1",
+        "description": "Ut på stigen. Lätt, slitstark och med rejält grepp – byggd för att ta dig fram över rötter, stenar och tuff terräng.",
+        "price": 1900,
+        "image": "https://cdn.intersport.se/productimages/690x600/156537303000_10.jpg",
+        "imageAlt": "Blå/gul Nike löparskor terräng",
+        "badge": "Rea"
+    }
+]
+
+

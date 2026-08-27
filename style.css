@@ -127,7 +127,7 @@ main h1 {
   font-size: 0.75rem;
   font-weight: bold;
   color: black;
-  background-color: lightgreen; /
+  background-color: lightgreen; 
 }
 
 .badge-rea {
@@ -173,7 +173,7 @@ main h1 {
 .produkt-skor .price {
   font-weight: bold;
   font-size: 1rem;
-  color: #1f2937;
+  color: #1d63c5;
   margin-top: 0.5rem;
   flex-grow: 0;
 }
@@ -264,6 +264,7 @@ textarea:focus {
   outline-offset: 2px;
 }
 
+
 /*  Footer  */
 footer {
   background-color: #1f2937;
@@ -304,4 +305,38 @@ footer a {
   color: #6b7280;
   font-size: 0.9rem;
   margin-top: 2rem;
+}
+
+/* cart */
+.cartHidden {
+  display: none;
+}
+
+.cart {
+  position: fixed;
+  top: 0;
+  right: 0;
+  width: 280px;
+  height: 100%;
+  background-color: whitesmoke;
+  padding: 1.5rem;
+  z-index: 200;
+
+}
+
+.buy-row {
+  display: flex;
+  gap: 0.3rem;
+  align-items: stretch;
+  margin-top: 0.5rem;
+
+
+}
+
+.qty-input {
+  margin-left: auto;
+  width: 4rem;
+  max-width: 100%;
+  border: grey 2px solid;
+  border-radius: 6px;
 }

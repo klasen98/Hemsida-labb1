@@ -5,6 +5,7 @@
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <link rel="stylesheet" href="style.css">
     <title>Produkter</title>
+    <script src="app.js" defer></script>
   </head>
   <body>
 
@@ -20,76 +21,21 @@
       <li><a href="privacy.html">Integritetspolicy</a></li>
     </ul>
   </nav>
+
+  <button id="cartToggle">🛒 Varukorg</button> 
 </header>
+
+<div id="cart" class="cart cartHidden">
+<button id="cartClose">Stäng</button>
+<h3>Din varukorg</h3>
+<ul id="cartItems"></ul>
+</div>
 
 <main>
   <h1>Alla löparskor</h1>
+  <h2>Produkter</h2>
+  <div id="productList" class="product-grid"></div>
 
-  <div class="product-grid"> 
-
-    <article class="produkt-skor">
-      <span class="badge-popu badge">Populär</span>
-      <img src="https://cdn.intersport.se/productimages/690x600/163146601000_10.jpg" 
-      alt="Svart/röd Nike löparskor tävling">
-
-      <h2>Nike</h2>
-      <h3>Vaporfly Next% 4</h3>
-      <p>Flyg fram. Lätt, snabb och responsiv löparsko som ger dig extra fart i varje steg.</p>
-      <p class="price">2900 kr </p>
-
-    </article>
-
-    <article class="produkt-skor">
-      <span class="badge">Nyhet</span>
-      <img src="https://cdn.intersport.se/productimages/690x600/157109608000_10.jpg" 
-      alt="Gul Nike löparskor tävling">
-
-      <h2>Nike</h2>
-      <h3>Alphafly Next% 3</h3>
-      <p>Byggd för fart. En explosiv löparsko för dig som vill springa snabbare och längre.</p>
-      <p class="price">3400 kr</p>
-
-    </article>
-
-
-    <article class="produkt-skor">
-            <span class="badge-rea badge">Rea</span>
-      <img src="https://cdn.intersport.se/productimages/690x600/161653901000_10.jpg" 
-      alt="Vit Nike löparskor träning">
-      <h2>Nike</h2>
-      <h3>Vomero Premium</h3>
-      <p>Lätt på foten, snabb på vägen. Komfortabel löparsko med härlig energi i steget.</p>
-      <p class="price">2400 kr</p>
-
-    </article>
-
-    <article class="produkt-skor">
-      <span class="badge-rea badge">Rea</span>
-      <img src="https://cdn.intersport.se/productimages/690x600/161653701000_10.jpg" 
-      alt="Orange/röd Nike löparskor terräng">
-      <h2>Nike</h2>
-      <h3>ACG Ultrafly Trail 2</h3>
-      <p>Redo för terrängen. Greppsäker och tålig trailsko som ger stabilitet och kontroll när stigen blir teknisk.
-    </p>
-    <p class="price">2800 kr</p>
-
-    </article>
-
-
-    <article class="produkt-skor">
-            <span class="badge-rea badge">Rea</span>
-      <img src="https://cdn.intersport.se/productimages/690x600/156537303000_10.jpg" 
-      alt="Blå/gul Nike löparskor terräng">
-      <h2>Nike</h2>
-      <h3>Ultrafly Trail 1</h3>
-      <p>Ut på stigen. Lätt, slitstark och med rejält grepp – byggd för att ta dig fram över rötter, stenar och tuff terräng.
-</p>
-      <p class="price">1900 kr</p>
-
-    </article>
-
-
-  </div>
 </main>
 
  <footer>
